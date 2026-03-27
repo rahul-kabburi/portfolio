@@ -1,0 +1,30 @@
+/* App.css is largely replaced by global index.css and component-specific css.
+   We can keep it empty or utilize it for overarching app-level layout tweaks if needed. */
+.app-container {
+  display: flex;
+  flex-direction: column;
+  min-height: 100vh;
+}
+
+main {
+  flex: 1;
+}
+
+.footer {
+  text-align: center;
+  padding: 2rem;
+  color: var(--text-muted);
+  font-family: monospace;
+  font-size: 0.9rem;
+  border-top: 1px solid var(--glass-border);
+  margin-top: 5rem;
+}
+
+.footer a {
+  color: var(--primary);
+  transition: color 0.3s ease;
+}
+
+.footer a:hover {
+  color: var(--primary-hover);
+}
