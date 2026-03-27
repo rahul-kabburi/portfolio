@@ -1,23 +1,30 @@
-import { useCallback } from "react";
-import Particles from "@tsparticles/react";
-import type { Container, Engine } from "tsparticles-engine";
+import { useCallback, useEffect, useState } from "react";
+import Particles, { initParticlesEngine } from "@tsparticles/react";
 import { loadFull } from "tsparticles";
 
 const StarBackground = () => {
-    const particlesInit = useCallback(async (engine: Engine) => {
-        // Loads the full bundle which contains all the particle configurations
-        await loadFull(engine);
+    const [init, setInit] = useState(false);
+
+    useEffect(() => {
+        initParticlesEngine(async (engine: any) => {
+            await loadFull(engine);
+        }).then(() => {
+            setInit(true);
+        });
     }, []);
 
-    const particlesLoaded = useCallback(async (container: Container | undefined) => {
-        // Callback functionality if needed after particles load
+    const particlesLoaded = useCallback(async (container: any) => {
+        console.log(container);
     }, []);
+
+    if (!init) {
+        return null;
+    }
 
     return (
         <Particles
             id="tsparticles"
-            init={particlesInit}
-            loaded={particlesLoaded}
+            particlesLoaded={particlesLoaded}
             options={{
                 background: {
                     color: {
@@ -30,8 +37,7 @@ const StarBackground = () => {
                         onHover: {
                             enable: true,
                             mode: "repulse",
-                        },
-                        resize: true,
+                        }
                     },
                     modes: {
                         repulse: {
@@ -60,18 +66,15 @@ const StarBackground = () => {
                     number: {
                         density: {
                             enable: true,
-                            area: 800,
+                            width: 800,
                         },
                         value: 120,
                     },
                     opacity: {
-                        value: 0.8,
-                        random: true,
+                        value: { min: 0.1, max: 0.8 },
                         animation: {
                             enable: true,
-                            speed: 1,
-                            minimumValue: 0.1,
-                            sync: false
+                            speed: 1
                         }
                     },
                     shape: {
@@ -79,12 +82,9 @@ const StarBackground = () => {
                     },
                     size: {
                         value: { min: 1, max: 2 },
-                        random: true,
                         animation: {
                             enable: true,
-                            speed: 2,
-                            minimumValue: 0.1,
-                            sync: false
+                            speed: 2
                         }
                     },
                 },
