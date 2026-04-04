@@ -3,16 +3,16 @@ import './Projects.css';
 const Projects = () => {
   const projects = [
     {
+      title: 'E-Commerce Distribution Engine',
+      description: 'Developed a responsive web application using React.js and Tailwind CSS featuring dynamic product filtering, cart persistence, authentication, and WhatsApp API integration. Architected and deployed the application on AWS using Amazon S3 and Amazon CloudFront, enabling serverless hosting, HTTPS delivery, CDN-based caching, and client-side routing support.',
+      tags: ['Node.js', 'React.js', 'MongoDB', 'JWT', 'Whatsapp API', 'AWS S3', 'AWS CloudFront']
+    },
+    {
       title: 'Storify',
       description: 'Storify is a versatile storage app where users can store, rename, delete, share, and organize all types of files. With features like sorting and file management, it makes organizing your digital assets easy and efficient.',
       tags: ['React', 'Appwrite', 'Tailwind CSS']
     },
 
-    {
-      title: 'E-Commerce Distribution Engine',
-      description: 'Developed a responsive web application using React.js and Tailwind CSS featuring dynamic product filtering, cart persistence, authentication, and WhatsApp API integration. Architected and deployed the application on AWS using Amazon S3 and Amazon CloudFront, enabling serverless hosting, HTTPS delivery, CDN-based caching, and client-side routing support.',
-      tags: ['Node.js', 'React.js', 'MongoDB', 'JWT', 'Whatsapp API', 'AWS S3', 'AWS CloudFront']
-    },
     {
       title: 'DineDash',
       description: 'Engineered a production-ready React application with Redux Toolkit, Firebase Auth, and optimized routing architecture. Integrated Gemini API, Razorpay payments, and Toastify notifications for real-time interaction and enhanced UX.',
