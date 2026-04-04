@@ -10,7 +10,7 @@ const Projects = () => {
 
     {
       title: 'E-Commerce Distribution Engine',
-      description: 'Developed a responsive grocery web application using React.js and Tailwind CSS featuring dynamic product filtering, cart persistence, authentication, and WhatsApp API integration. Architected and deployed the application on AWS using Amazon S3 and Amazon CloudFront, enabling serverless hosting, HTTPS delivery, CDN-based caching, and client-side routing support.',
+      description: 'Developed a responsive web application using React.js and Tailwind CSS featuring dynamic product filtering, cart persistence, authentication, and WhatsApp API integration. Architected and deployed the application on AWS using Amazon S3 and Amazon CloudFront, enabling serverless hosting, HTTPS delivery, CDN-based caching, and client-side routing support.',
       tags: ['Node.js', 'React.js', 'MongoDB', 'JWT', 'Whatsapp API', 'AWS S3', 'AWS CloudFront']
     },
     {
