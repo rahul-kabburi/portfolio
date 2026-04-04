@@ -15,6 +15,7 @@ const StarBackground = () => {
 
     const particlesLoaded = useCallback(async (container: any) => {
         console.log(container);
+        console.log("particles loaded");
     }, []);
 
     if (!init) {
