@@ -10,8 +10,8 @@ const Projects = () => {
 
     {
       title: 'E-Commerce Distribution Engine',
-      description: 'Built a responsive grocery web app using React.js and Tailwind CSS with dynamic product filtering and cart persistence. Implemented authentication, protected routes, and WhatsApp API integration for real-time customer support and seamless user experience.',
-      tags: ['Node.js', 'React.js', 'MongoDB', 'JWT', 'Whatsapp API']
+      description: 'Developed a responsive grocery web application using React.js and Tailwind CSS featuring dynamic product filtering, cart persistence, authentication, and WhatsApp API integration. Architected and deployed the application on AWS using Amazon S3 and Amazon CloudFront, enabling serverless hosting, HTTPS delivery, CDN-based caching, and client-side routing support.',
+      tags: ['Node.js', 'React.js', 'MongoDB', 'JWT', 'Whatsapp API', 'AWS S3', 'AWS CloudFront']
     },
     {
       title: 'DineDash',
@@ -31,7 +31,7 @@ const Projects = () => {
     {
       title: 'Scalable Logistics & Infrastructure',
       description: 'Developed a full-stack MERN food delivery platform with dynamic menus, cart management, and order tracking. Built secure backend APIs with JWT authentication, integrated Multer for image uploads, and optimized UI/UX for improved engagement and performance.',
-      tags: ['React.js', 'Express.js', 'Node.js', 'MongoDB', 'Tailwind CSS', 'JWT', 'Multer']
+      tags: ['React.js', 'Express.js', 'Node.js', 'MongoDB', 'Tailwind CSS', 'JWT', 'Multer', 'AWS S3', 'AWS CloudFront', 'AWS EC2']
     }
   ];
 
